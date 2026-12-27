@@ -35,19 +35,19 @@
 <table>
 <tr>
 <td><img alt="EDIOSS" src="https://img.shields.io/badge/EDIOSS-C2185B?style=for-the-badge"></td>
-<td>The product I am building at Samt AI. New design in progress.</td>
+<td>A system that turns business data into clear plans managers can approve.</td>
 </tr>
 <tr>
 <td><img alt="Tender Matcher" src="https://img.shields.io/badge/TENDER_MATCHER-D9542F?style=for-the-badge"></td>
-<td>Finds public tenders in Oman that a company can bid on, scores them and shows the proof behind each score.</td>
+<td>A platform that helps companies find tenders they qualify for and see what's missing.</td>
 </tr>
 <tr>
 <td><img alt="Amanah" src="https://img.shields.io/badge/AMANAH-1F8A6E?style=for-the-badge"></td>
-<td>Website and phone app for running a mosque in Oman: prayer times, money, rent, schedules and news.</td>
+<td>A system for mosques that tracks finances, rent, schedules and prayer times in one place.</td>
 </tr>
 <tr>
 <td><img alt="Trading bots" src="https://img.shields.io/badge/TRADING_BOTS-B8860B?style=for-the-badge"></td>
-<td>A MetaTrader 5 bot for gold, and a bot that scans US stocks, paper trades shares and options and sends phone alerts.</td>
+<td>Automated systems that apply trading rules consistently to gold and US stocks.</td>
 </tr>
 </table>
 
