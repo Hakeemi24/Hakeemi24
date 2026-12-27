@@ -35,19 +35,19 @@
 <table>
 <tr>
 <td><img alt="EDIOSS" src="https://img.shields.io/badge/EDIOSS-C2185B?style=for-the-badge"></td>
-<td>A system that turns business data into clear plans managers can approve.</td>
+<td>AI planning platform that turns company data into optimised purchasing, production and transfer plans, shows the trade-offs, and keeps managers in control of every approval.</td>
 </tr>
 <tr>
 <td><img alt="Tender Matcher" src="https://img.shields.io/badge/TENDER_MATCHER-D9542F?style=for-the-badge"></td>
-<td>A platform that helps companies find tenders they qualify for and see what's missing.</td>
+<td>Bid/no-bid screening for public tenders. It pulls requirements from tender documents, checks eligibility, flags compliance gaps and scores fit.</td>
 </tr>
 <tr>
 <td><img alt="Amanah" src="https://img.shields.io/badge/AMANAH-1F8A6E?style=for-the-badge"></td>
-<td>A system for mosques that tracks finances, rent, schedules and prayer times in one place.</td>
+<td>Mosque management platform covering income and expenses, rent collection, scheduling and prayer times, with separation of duties on approvals and an uneditable ledger.</td>
 </tr>
 <tr>
 <td><img alt="Trading bots" src="https://img.shields.io/badge/TRADING_BOTS-B8860B?style=for-the-badge"></td>
-<td>Automated systems that apply trading rules consistently to gold and US stocks.</td>
+<td>Rule-based algorithmic trading: an MT5 Expert Advisor for gold, and a US equity and options scanner with paper trading and signal alerts.</td>
 </tr>
 </table>
 
